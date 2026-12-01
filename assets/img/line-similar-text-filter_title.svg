@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">LINE PLUS · MODERATION</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">techblog.lycorp.co.jp · 2026-11-30</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">유사 텍스트 필터의 세 단계</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">모델 학습 없이 과거 검수 결과를 재사용한다</tspan></text>
+  <rect x="88" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">1</tspan></text>
+  <text x="108" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">MinHash </tspan><tspan font-family="IBM Plex Sans KR">검색</tspan></text>
+  <text x="108" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">OpenSearch min_hash</tspan></text>
+  <rect x="446" y="267" width="314" height="141" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="466" y="303" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">2</tspan></text>
+  <text x="466" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Jaccard </tspan><tspan font-family="IBM Plex Sans KR">재순위화</tspan></text>
+  <text x="466" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">토큰 </tspan><tspan font-family="IBM Plex Mono">bigram </tspan><tspan font-family="IBM Plex Sans KR">집합</tspan></text>
+  <path d="M409 337 L430 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M439 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="804" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="824" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">3</tspan></text>
+  <text x="824" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">k-NN </tspan><tspan font-family="IBM Plex Sans KR">분류</tspan></text>
+  <text x="824" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">정책별 유사도 합산</tspan></text>
+  <path d="M767 337 L788 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M797 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">hash_count</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">40</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">bucket_count 1</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">min_score · size</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">0.5 · 30</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">후보 검색 쿼리</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">sim0.7 Hit</tspan><tspan font-family="IBM Plex Sans KR">@</tspan><tspan font-family="IBM Plex Mono">30</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">99%+</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">B </tspan><tspan font-family="IBM Plex Sans KR">국가 제외</tspan></text>
+</svg>
