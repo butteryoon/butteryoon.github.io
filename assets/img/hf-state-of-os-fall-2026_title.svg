@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">HUGGING FACE · OPEN MODELS</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">huggingface.co · 2026-11-30</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">오픈 모델을 고를 때 볼 숫자</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">DeepSWE 9</tspan><tspan font-family="IBM Plex Sans KR">월 리더보드, 같은 </tspan><tspan font-family="IBM Plex Mono">mini-swe-agent </tspan><tspan font-family="IBM Plex Sans KR">하네스</tspan></text>
+  <rect x="88" y="253" width="504" height="170" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="108" y="297" font-weight="600" font-size="24" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">GLM-5.3</tspan></text>
+  <path d="M108 315 L572 315" stroke="#30425f" stroke-width="1"/>
+  <circle cx="112" cy="341" r="3" fill="#44587e"/>
+  <text x="126" y="347" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">과제 해결 </tspan><tspan font-family="IBM Plex Mono">69%</tspan></text>
+  <circle cx="112" cy="373" r="3" fill="#5ad1b4"/>
+  <text x="126" y="379" font-weight="600" font-size="18" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">과제당 $</tspan><tspan font-family="IBM Plex Mono">3.99</tspan></text>
+  <rect x="616" y="253" width="504" height="170" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="636" y="297" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Fable 5</tspan></text>
+  <path d="M636 315 L1100 315" stroke="#30425f" stroke-width="1"/>
+  <circle cx="640" cy="341" r="3" fill="#44587e"/>
+  <text x="654" y="347" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">과제 해결 </tspan><tspan font-family="IBM Plex Mono">70%</tspan></text>
+  <circle cx="640" cy="373" r="3" fill="#44587e"/>
+  <text x="654" y="379" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">과제당 $</tspan><tspan font-family="IBM Plex Mono">13.41</tspan></text>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">프런티어와의 거리</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">2~5</tspan><tspan font-family="IBM Plex Sans KR">개월</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">AI World</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">TB-Science </tspan><tspan font-family="IBM Plex Sans KR">오픈 최고</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">13%</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">Astra 63%</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Community Evals</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">1,200+</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">리더보드 항목</tspan></text>
+</svg>
