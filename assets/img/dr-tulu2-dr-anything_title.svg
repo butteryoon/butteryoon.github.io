@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">AI2 · DEEP RESEARCH AGENT</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">huggingface.co · 2026-12-01</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">검색 </tspan><tspan font-family="IBM Plex Mono">API </tspan><tspan font-family="IBM Plex Sans KR">없이 딥 리서치 에이전트 학습</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">DR-Tulu2-4B</tspan><tspan font-family="IBM Plex Sans KR">와 </tspan><tspan font-family="IBM Plex Mono">DR-Anything </tspan><tspan font-family="IBM Plex Sans KR">— 학습 검색을 로컬 </tspan><tspan font-family="IBM Plex Mono">BM25</tspan><tspan font-family="IBM Plex Sans KR">로 옮긴 결과</tspan></text>
+  <rect x="88" y="237" width="504" height="202" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="108" y="281" font-weight="600" font-size="24" fill="#5ad1b4"><tspan font-family="IBM Plex Sans KR">시뮬레이션 (로컬 </tspan><tspan font-family="IBM Plex Mono">BM25)</tspan></text>
+  <path d="M108 299 L572 299" stroke="#30425f" stroke-width="1"/>
+  <circle cx="112" cy="325" r="3" fill="#5ad1b4"/>
+  <text x="126" y="331" font-weight="600" font-size="18" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">검색 </tspan><tspan font-family="IBM Plex Mono">API </tspan><tspan font-family="IBM Plex Sans KR">비용 $</tspan><tspan font-family="IBM Plex Mono">17.52</tspan></text>
+  <circle cx="112" cy="357" r="3" fill="#44587e"/>
+  <text x="126" y="363" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">검색 대기 평균 </tspan><tspan font-family="IBM Plex Mono">0.8</tspan><tspan font-family="IBM Plex Sans KR">초</tspan></text>
+  <circle cx="112" cy="389" r="3" fill="#44587e"/>
+  <text x="126" y="395" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">라이브 웹 점수 </tspan><tspan font-family="IBM Plex Mono">38.2</tspan></text>
+  <rect x="616" y="237" width="504" height="202" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="636" y="281" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">라이브 웹 검색 </tspan><tspan font-family="IBM Plex Mono">API</tspan></text>
+  <path d="M636 299 L1100 299" stroke="#30425f" stroke-width="1"/>
+  <circle cx="640" cy="325" r="3" fill="#44587e"/>
+  <text x="654" y="331" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">검색 </tspan><tspan font-family="IBM Plex Mono">API </tspan><tspan font-family="IBM Plex Sans KR">비용 $</tspan><tspan font-family="IBM Plex Mono">4,548</tspan></text>
+  <circle cx="640" cy="357" r="3" fill="#44587e"/>
+  <text x="654" y="363" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">검색 대기 평균 </tspan><tspan font-family="IBM Plex Mono">186</tspan><tspan font-family="IBM Plex Sans KR">초</tspan></text>
+  <circle cx="640" cy="389" r="3" fill="#44587e"/>
+  <text x="654" y="395" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">라이브 웹 점수 </tspan><tspan font-family="IBM Plex Mono">35.4</tspan></text>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">모델</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">4B</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">Apache 2.0</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">10</tspan><tspan font-family="IBM Plex Sans KR">개 벤치마크 평균</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">49.3</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">공개 </tspan><tspan font-family="IBM Plex Mono">9/10 </tspan><tspan font-family="IBM Plex Sans KR">최고</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">권장 </tspan><tspan font-family="IBM Plex Mono">VRAM</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">24 GB</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">세션 </tspan><tspan font-family="IBM Plex Mono">1</tspan><tspan font-family="IBM Plex Sans KR">개 기준</tspan></text>
+</svg>
