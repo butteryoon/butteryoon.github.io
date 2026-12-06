@@ -12,7 +12,7 @@ categories: dev
 source_url: https://blogs.nvidia.co.kr/blog/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents/
 source_date: 2026-11-23
 ---
-NVIDIA 한국 블로그에 11월 23일 [「AI 에이전트로 과학적 발견 가속화하는 NVIDIA Nemotron for Science」](https://blogs.nvidia.co.kr/blog/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents/){:target="_blank"}가 올라왔다. 글 자체는 발표문이라 파트너 사례와 인용이 대부분이다. 다만 글이 가리키는 모델과 데이터셋은 지금 Hugging Face에서 받을 수 있고 데이터셋을 채점하는 환경은 NeMo Gym 저장소에 공개돼 있다. 그래서 발표문은 짧게 요약하고 직접 써 볼 사람에게 필요한 내용은 [데이터셋 카드](https://huggingface.co/datasets/nvidia/Nemotron-RL-litmus-bench-v0.2){:target="_blank"}와 [NeMo Gym 저장소](https://github.com/NVIDIA-NeMo/Gym){:target="_blank"}의 README에서 가져와 출처를 구분해 적는다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+NVIDIA 한국 블로그에 11월 23일 [「AI 에이전트로 과학적 발견 가속화하는 NVIDIA Nemotron for Science」](https://blogs.nvidia.co.kr/blog/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents/){:target="_blank"}가 올라왔다. 글 자체는 발표문이라 파트너 사례와 인용이 대부분이다. 다만 글이 가리키는 모델과 데이터셋은 지금 Hugging Face에서 받을 수 있고 데이터셋을 채점하는 환경은 NeMo Gym 저장소에 공개돼 있다. 그래서 발표문은 짧게 요약하고 직접 써 볼 사람에게 필요한 내용은 [데이터셋 카드](https://huggingface.co/datasets/nvidia/Nemotron-RL-litmus-bench-v0.2){:target="_blank"}와 [NeMo Gym 저장소](https://github.com/NVIDIA-NeMo/Gym){:target="_blank"}의 README에서 가져와 출처를 구분해 적는다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 

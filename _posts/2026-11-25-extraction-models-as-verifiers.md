@@ -13,7 +13,7 @@ source_url: https://nlp.elvissaravia.com/p/extraction-models-as-verifiers-for
 source_date: 2026-11-24
 ---
 
-DAIR.AI의 Elvis Saravia가 추출 모델을 에이전트의 검증기로 쓰는 구성을 정리한 글을 올렸다. 소재는 Nace가 Drex Max에 추가한 Drex for Extraction이다. 추출 모델은 답을 새로 쓰지 않고 입력 안의 위치를 가리키기 때문에, 에이전트가 낸 주장이 원문에 실제로 있는지 확인하는 단계로 쓸 수 있다는 것이 요지다. 이 글은 Nace가 후원한 글이라고 원문 끝에 적혀 있다. 그래서 수치는 Nace 제품 페이지와 공식 문서를 따로 받아 대조했고 원문이 말하지 않는 불리한 수치도 함께 적는다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+DAIR.AI의 Elvis Saravia가 추출 모델을 에이전트의 검증기로 쓰는 구성을 정리한 글을 올렸다. 소재는 Nace가 Drex Max에 추가한 Drex for Extraction이다. 추출 모델은 답을 새로 쓰지 않고 입력 안의 위치를 가리키기 때문에, 에이전트가 낸 주장이 원문에 실제로 있는지 확인하는 단계로 쓸 수 있다는 것이 요지다. 이 글은 Nace가 후원한 글이라고 원문 끝에 적혀 있다. 그래서 수치는 Nace 제품 페이지와 공식 문서를 따로 받아 대조했고 원문이 말하지 않는 불리한 수치도 함께 적는다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 

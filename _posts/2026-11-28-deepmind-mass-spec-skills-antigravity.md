@@ -13,7 +13,7 @@ source_url: https://deepmind.google/blog/interpreting-mass-spectra-with-google-a
 source_date: 2026-11-25
 ---
 
-Google DeepMind가 Google Antigravity에서 쓰는 질량분석 스킬 묶음 Mass Spec Skills를 공개했다. 주제는 탠덤 질량 스펙트럼(MS/MS)에서 분자 구조를 찾는 일이라 화학 분석을 하지 않는 사람에게는 먼 이야기처럼 보인다. 그런데 글 뒤쪽에 에이전트를 운영하는 사람이 그대로 가져갈 비교 실험이 있다. 같은 모델, 같은 과제에서 인터넷 접근만 준 경우와 스킬까지 붙인 경우를 나란히 잰 것이다. 이 글은 그 실험과 스킬의 구성 방식을 중심으로 정리한다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+Google DeepMind가 Google Antigravity에서 쓰는 질량분석 스킬 묶음 Mass Spec Skills를 공개했다. 주제는 탠덤 질량 스펙트럼(MS/MS)에서 분자 구조를 찾는 일이라 화학 분석을 하지 않는 사람에게는 먼 이야기처럼 보인다. 그런데 글 뒤쪽에 에이전트를 운영하는 사람이 그대로 가져갈 비교 실험이 있다. 같은 모델, 같은 과제에서 인터넷 접근만 준 경우와 스킬까지 붙인 경우를 나란히 잰 것이다. 이 글은 그 실험과 스킬의 구성 방식을 중심으로 정리한다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 

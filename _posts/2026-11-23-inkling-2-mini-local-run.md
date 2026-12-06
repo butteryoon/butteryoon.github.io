@@ -12,7 +12,7 @@ categories: dev
 source_url: https://huggingface.co/blog/inkling2mini
 source_date: 2026-11-20
 ---
-Hugging Face가 11월 20일 [Welcome Inkling 2 Mini](https://huggingface.co/blog/inkling2mini){:target="_blank"} 글을 올렸다. Thinking Machines Lab이 공개한 오픈 웨이트 멀티모달 모델이고 같은 계열의 Inkling 2 Small보다 훨씬 작아 로컬 장비를 겨냥한다. 글은 구조 설명과 데모가 절반이지만 로컬 모델을 직접 돌리는 쪽에서 오늘 확인할 것은 라이선스와 필요 메모리, 런타임별 실행 명령, reasoning effort 설정, 그리고 모델 카드가 적어 둔 에이전트 사용 제약이다. 블로그 글에 없는 라이선스·하드웨어·제약은 [모델 카드](https://huggingface.co/thinkingmachines/Inkling-2-Mini){:target="_blank"}에서 가져왔고 출처를 구분해 적는다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+Hugging Face가 11월 20일 [Welcome Inkling 2 Mini](https://huggingface.co/blog/inkling2mini){:target="_blank"} 글을 올렸다. Thinking Machines Lab이 공개한 오픈 웨이트 멀티모달 모델이고 같은 계열의 Inkling 2 Small보다 훨씬 작아 로컬 장비를 겨냥한다. 글은 구조 설명과 데모가 절반이지만 로컬 모델을 직접 돌리는 쪽에서 오늘 확인할 것은 라이선스와 필요 메모리, 런타임별 실행 명령, reasoning effort 설정, 그리고 모델 카드가 적어 둔 에이전트 사용 제약이다. 블로그 글에 없는 라이선스·하드웨어·제약은 [모델 카드](https://huggingface.co/thinkingmachines/Inkling-2-Mini){:target="_blank"}에서 가져왔고 출처를 구분해 적는다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 

@@ -13,7 +13,7 @@ source_url: https://huggingface.co/blog/qvac/visionpsy2-blog
 source_date: 2026-12-03
 ---
 
-Tether AI Research가 1B 파라미터 미만의 온디바이스 비전-언어 모델(VLM) VisionPsy2를 공개했다. 모델은 약 850M짜리 VisionPsy2-850M과 그것을 깎아 만든 약 490M짜리 VisionPsy2-490M 두 개다. 이 글에서 볼 것은 세 가지다. 지금 내려받을 수 있는 파일이 무엇이고 어느 양자화를 고르면 되는지, llama.cpp로 돌릴 때 어떤 설정을 빠뜨리면 안 되는지, 그리고 한국어로 쓸 수 있는지다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+Tether AI Research가 1B 파라미터 미만의 온디바이스 비전-언어 모델(VLM) VisionPsy2를 공개했다. 모델은 약 850M짜리 VisionPsy2-850M과 그것을 깎아 만든 약 490M짜리 VisionPsy2-490M 두 개다. 이 글에서 볼 것은 세 가지다. 지금 내려받을 수 있는 파일이 무엇이고 어느 양자화를 고르면 되는지, llama.cpp로 돌릴 때 어떤 설정을 빠뜨리면 안 되는지, 그리고 한국어로 쓸 수 있는지다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 

@@ -13,7 +13,7 @@ source_url: https://huggingface.co/blog/allenai/dr-tulu2
 source_date: 2026-12-01
 ---
 
-Ai2(Allen Institute for AI)가 딥 리서치 에이전트 DR Tulu 2를 공개했다. 모델은 4B 파라미터짜리 DR-Tulu2-4B이고 함께 나온 DR-Anything은 문서 모음에서 학습용 질문·채점 기준·로컬 검색 환경을 자동으로 만드는 프레임워크다. 이 글에서 볼 것은 두 가지다. 하나는 학습 중 검색을 상용 웹 검색 API에서 로컬 BM25 색인으로 옮겼을 때 비용과 대기 시간이 어떻게 바뀌었는가이고 다른 하나는 공개된 가중치와 저장소로 지금 무엇을 돌려 볼 수 있는가이다. (이 글의 초안은 Orca Bots 가 작성했고, Claude가 검수 후 발행했다.)
+Ai2(Allen Institute for AI)가 딥 리서치 에이전트 DR Tulu 2를 공개했다. 모델은 4B 파라미터짜리 DR-Tulu2-4B이고 함께 나온 DR-Anything은 문서 모음에서 학습용 질문·채점 기준·로컬 검색 환경을 자동으로 만드는 프레임워크다. 이 글에서 볼 것은 두 가지다. 하나는 학습 중 검색을 상용 웹 검색 API에서 로컬 BM25 색인으로 옮겼을 때 비용과 대기 시간이 어떻게 바뀌었는가이고 다른 하나는 공개된 가중치와 저장소로 지금 무엇을 돌려 볼 수 있는가이다. (이 글의 초안은 Orca Bots이 작성했고, Claude가 검수 후 발행했다.)
 
 <!--more-->
 
