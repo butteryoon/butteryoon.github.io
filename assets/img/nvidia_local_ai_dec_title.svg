@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">NVIDIA · LOCAL AI · GTC DC</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">blogs.nvidia.co.kr · 2026-12-03</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">지금 받을 수 있는 것, 아직 예정인 것</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">OpenShell · DGX Spark 8</tspan><tspan font-family="IBM Plex Sans KR">대 · </tspan><tspan font-family="IBM Plex Mono">RTX Spark </tspan><tspan font-family="IBM Plex Sans KR">리눅스 · </tspan><tspan font-family="IBM Plex Mono">Inkling 2 Mini</tspan></text>
+  <rect x="88" y="221" width="504" height="234" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="108" y="265" font-weight="600" font-size="24" fill="#5ad1b4"><tspan font-family="IBM Plex Sans KR">지금 된다</tspan></text>
+  <path d="M108 283 L572 283" stroke="#30425f" stroke-width="1"/>
+  <circle cx="112" cy="309" r="3" fill="#44587e"/>
+  <text x="126" y="315" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Inkling 2 Mini GGUF</tspan></text>
+  <circle cx="112" cy="341" r="3" fill="#44587e"/>
+  <text x="126" y="347" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">RTX Spark </tspan><tspan font-family="IBM Plex Sans KR">리눅스 실험 빌드</tspan></text>
+  <circle cx="112" cy="373" r="3" fill="#44587e"/>
+  <text x="126" y="379" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">DGX Spark 8</tspan><tspan font-family="IBM Plex Sans KR">대 클러스터</tspan></text>
+  <circle cx="112" cy="405" r="3" fill="#44587e"/>
+  <text x="126" y="411" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">PAIR 1.1</tspan></text>
+  <rect x="616" y="221" width="504" height="234" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="636" y="265" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">아직 예정</tspan></text>
+  <path d="M636 283 L1100 283" stroke="#30425f" stroke-width="1"/>
+  <circle cx="640" cy="309" r="3" fill="#44587e"/>
+  <text x="654" y="315" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Nemotron 3.5 Decision</tspan></text>
+  <circle cx="640" cy="341" r="3" fill="#44587e"/>
+  <text x="654" y="347" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Nemotron 4 Super</tspan></text>
+  <circle cx="640" cy="373" r="3" fill="#44587e"/>
+  <text x="654" y="379" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">OpenShell </tspan><tspan font-family="IBM Plex Sans KR">베타 (</tspan><tspan font-family="IBM Plex Mono">Perplexity)</tspan></text>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">3</tspan><tspan font-family="IBM Plex Sans KR">비트 </tspan><tspan font-family="IBM Plex Mono">GGUF</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">13-15 GB</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">16GB</tspan><tspan font-family="IBM Plex Sans KR">급 상한</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">4</tspan><tspan font-family="IBM Plex Sans KR">비트 권장</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">17-18 GB</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">UD-Q4_K_XL</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">8</tspan><tspan font-family="IBM Plex Sans KR">대 디코드</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">4.43x</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">스위치 구성</tspan></text>
+</svg>
