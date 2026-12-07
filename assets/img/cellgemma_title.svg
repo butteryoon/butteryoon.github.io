@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">GOOGLE DEEPMIND · OPEN MODEL</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">deepmind.google · 2026-12-01</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">CellGemma: </tspan><tspan font-family="IBM Plex Sans KR">세포 반응 예측 전용 </tspan><tspan font-family="IBM Plex Mono">Gemma 4</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">유전자 전용 토큰, 평균과의 차이만 예측, 디코더로 연속값 복원</tspan></text>
+  <rect x="88" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">INPUT</tspan></text>
+  <text x="108" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">세포 문장</tspan></text>
+  <text x="108" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">유전자 상위 </tspan><tspan font-family="IBM Plex Mono">1,000</tspan><tspan font-family="IBM Plex Sans KR">개</tspan></text>
+  <rect x="446" y="267" width="314" height="141" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="466" y="303" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">LLM</tspan></text>
+  <text x="466" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">CellGemma</tspan></text>
+  <text x="466" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">+GENE / -GENE </tspan><tspan font-family="IBM Plex Sans KR">순위</tspan></text>
+  <path d="M409 337 L430 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M439 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="804" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="824" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">MLP</tspan></text>
+  <text x="824" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">ExpressionDecoder</tspan></text>
+  <text x="824" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">데이터셋별 연속값</tspan></text>
+  <path d="M767 337 L788 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M797 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">유효 파라미터</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">4.5B</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">Gemma 4 E4B</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">VRAM</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">약 </tspan><tspan font-family="IBM Plex Mono">18GB</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">bfloat16</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">라이선스</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Apache 2.0</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">연구용</tspan></text>
+</svg>
