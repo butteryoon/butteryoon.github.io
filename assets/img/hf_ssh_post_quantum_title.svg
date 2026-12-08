@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">HUGGING FACE · SSH</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">huggingface.co · 2026-12-08</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Hub SSH </tspan><tspan font-family="IBM Plex Sans KR">호스트 키 교체</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">known_hosts</tspan><tspan font-family="IBM Plex Sans KR">를 언제 무엇으로 바꾸나</tspan></text>
+  <rect x="88" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Sans KR">교체 전</tspan></text>
+  <text x="108" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">새 줄 추가</tspan></text>
+  <text x="108" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">옛 줄 옆에 고정</tspan></text>
+  <rect x="446" y="267" width="314" height="141" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="466" y="303" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">12/9 09:00 UTC</tspan></text>
+  <text x="466" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">호스트 키 교체</tspan></text>
+  <text x="466" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">SHA-1 RSA </tspan><tspan font-family="IBM Plex Sans KR">서명 거부</tspan></text>
+  <path d="M409 337 L430 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M439 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="804" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="824" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Sans KR">교체 후</tspan></text>
+  <text x="824" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">옛 줄 삭제</tspan></text>
+  <text x="824" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">ssh-keyscan </tspan><tspan font-family="IBM Plex Sans KR">금지</tspan></text>
+  <path d="M767 337 L788 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M797 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">대상 엔드포인트</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">3</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">hf.co · space · jobs</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">키 교환</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">mlkem768</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">12/3</tspan><tspan font-family="IBM Plex Sans KR">부터 제공</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">PQ </tspan><tspan font-family="IBM Plex Sans KR">사용자 키</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">10.6+</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">OpenSSH, </tspan><tspan font-family="IBM Plex Sans KR">선택 사항</tspan></text>
+</svg>
