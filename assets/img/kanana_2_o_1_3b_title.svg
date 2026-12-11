@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">KAKAO · OMNIMODAL</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">tech.kakao.com · 2026-12-11</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Kanana-2-o-1.3b </tspan><tspan font-family="IBM Plex Sans KR">세 가지 체크포인트</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">저장소 하나, 리비전 셋 — 원본·</tspan><tspan font-family="IBM Plex Mono">4</tspan><tspan font-family="IBM Plex Sans KR">비트 양자화·추측 디코딩 </tspan><tspan font-family="IBM Plex Mono">draft</tspan></text>
+  <rect x="88" y="223" width="1032" height="68" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="110" y="266" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">kakaocorp/kanana-2-o-1.3b</tspan></text>
+  <text x="1098" y="266" font-weight="400" font-size="18" fill="#8ea4c6" text-anchor="end"><tspan font-family="IBM Plex Sans KR">텍스트·이미지·음성 입력 </tspan><tspan font-family="IBM Plex Mono">→ </tspan><tspan font-family="IBM Plex Sans KR">텍스트 출력</tspan></text>
+  <path d="M252 297 L252 302" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M252 311 l-5.5 -9 l11 0 z" fill="#4d6490"/>
+  <rect x="88" y="317" width="328" height="136" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="353" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">main</tspan></text>
+  <text x="108" y="379" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">원본 </tspan><tspan font-family="IBM Plex Mono">BF16</tspan></text>
+  <text x="108" y="414" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">3.06 GB</tspan></text>
+  <path d="M604 297 L604 302" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M604 311 l-5.5 -9 l11 0 z" fill="#4d6490"/>
+  <rect x="440" y="317" width="328" height="136" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="460" y="353" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">w4a16</tspan></text>
+  <text x="460" y="379" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">4</tspan><tspan font-family="IBM Plex Sans KR">비트 양자화</tspan></text>
+  <text x="460" y="414" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">1.16 GB</tspan></text>
+  <path d="M956 297 L956 302" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M956 311 l-5.5 -9 l11 0 z" fill="#4d6490"/>
+  <rect x="792" y="317" width="328" height="136" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="812" y="353" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">dflash2</tspan></text>
+  <text x="812" y="379" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">draft </tspan><tspan font-family="IBM Plex Sans KR">모델</tspan></text>
+  <text x="812" y="414" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">~259M </tspan><tspan font-family="IBM Plex Sans KR">파라미터</tspan></text>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">W4A16 </tspan><tspan font-family="IBM Plex Sans KR">크기</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">38.0%</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">원본 대비</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Decode speedup</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">최대 </tspan><tspan font-family="IBM Plex Mono">7.19x</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">DFlash2</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">스트리밍 블록</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">0.48</tspan><tspan font-family="IBM Plex Sans KR">초</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">받아쓰기·번역</tspan></text>
+</svg>
