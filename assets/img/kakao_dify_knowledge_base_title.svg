@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">KAKAO TECH · KNOWLEDGE BASE</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">tech.kakao.com · 2026-12-15</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="38" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">문서를 매일 지식베이스로, 코드와 대조</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">카카오 </tspan><tspan font-family="IBM Plex Mono">DBaaS </tspan><tspan font-family="IBM Plex Sans KR">조직의 </tspan><tspan font-family="IBM Plex Mono">Dify </tspan><tspan font-family="IBM Plex Sans KR">운영기</tspan></text>
+  <rect x="88" y="267" width="237" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">SOURCE</tspan></text>
+  <text x="108" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">위키 · </tspan><tspan font-family="IBM Plex Mono">docs/</tspan></text>
+  <text x="108" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Owner</tspan><tspan font-family="IBM Plex Sans KR">와 갱신 기한</tspan></text>
+  <rect x="353" y="267" width="237" height="141" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="373" y="303" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">DBag</tspan></text>
+  <text x="373" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">매일 변환</tspan></text>
+  <text x="373" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">다섯 군데 표본</tspan></text>
+  <path d="M332 337 L337 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M346 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="618" y="267" width="237" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="638" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">Dify</tspan></text>
+  <text x="638" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">지식베이스</tspan></text>
+  <text x="638" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">RAG </tspan><tspan font-family="IBM Plex Sans KR">검색</tspan></text>
+  <path d="M597 337 L602 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M611 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="883" y="267" width="237" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="903" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">DACS</tspan></text>
+  <text x="903" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">코드 대조</tspan></text>
+  <text x="903" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">PR </tspan><tspan font-family="IBM Plex Sans KR">변경분 검증</tspan></text>
+  <path d="M862 337 L867 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M876 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">docs/ </tspan><tspan font-family="IBM Plex Sans KR">갱신</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">48</tspan><tspan font-family="IBM Plex Sans KR">시간</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">코드 변경 후</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">지식 항목</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">53</tspan><tspan font-family="IBM Plex Sans KR">건</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">27</tspan><tspan font-family="IBM Plex Sans KR">건 매일 동기화</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">매일 검증</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">26</tspan><tspan font-family="IBM Plex Sans KR">개</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">프로젝트</tspan></text>
+</svg>
