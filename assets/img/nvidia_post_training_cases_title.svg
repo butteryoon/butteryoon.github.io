@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">NVIDIA · POST-TRAINING</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">blogs.nvidia.co.kr · 2026-12-15</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="38" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">오픈 모델 사후 학습 사례, 수치의 조건</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">NVIDIA</tspan><tspan font-family="IBM Plex Sans KR">가 든 사례를 각 회사 글에서 다시 읽었다</tspan></text>
+  <rect x="88" y="287" width="328" height="202" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="331" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Shopify</tspan></text>
+  <path d="M108 349 L396 349" stroke="#30425f" stroke-width="1"/>
+  <circle cx="112" cy="375" r="3" fill="#44587e"/>
+  <text x="126" y="381" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">GraphQL </tspan><tspan font-family="IBM Plex Sans KR">서브에이전트</tspan></text>
+  <circle cx="112" cy="407" r="3" fill="#5ad1b4"/>
+  <text x="126" y="413" font-weight="600" font-size="18" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">37.7 → 74.5</tspan></text>
+  <circle cx="112" cy="439" r="3" fill="#44587e"/>
+  <text x="126" y="445" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">루프 </tspan><tspan font-family="IBM Plex Mono">6</tspan><tspan font-family="IBM Plex Sans KR">회 · 예제 </tspan><tspan font-family="IBM Plex Mono">61,000</tspan><tspan font-family="IBM Plex Sans KR">건</tspan></text>
+  <rect x="440" y="287" width="328" height="202" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="460" y="331" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">CodeRabbit</tspan></text>
+  <path d="M460 349 L748 349" stroke="#30425f" stroke-width="1"/>
+  <circle cx="464" cy="375" r="3" fill="#44587e"/>
+  <text x="478" y="381" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">코드 리뷰 라우팅</tspan></text>
+  <circle cx="464" cy="407" r="3" fill="#44587e"/>
+  <text x="478" y="413" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">75.8% → 80.7%</tspan></text>
+  <circle cx="464" cy="439" r="3" fill="#44587e"/>
+  <text x="478" y="445" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">비용 </tspan><tspan font-family="IBM Plex Mono">50.4%</tspan><tspan font-family="IBM Plex Sans KR">는 포화 기준</tspan></text>
+  <rect x="792" y="287" width="328" height="202" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="812" y="331" font-weight="600" font-size="24" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Harvey</tspan></text>
+  <path d="M812 349 L1100 349" stroke="#30425f" stroke-width="1"/>
+  <circle cx="816" cy="375" r="3" fill="#44587e"/>
+  <text x="830" y="381" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">판례 검색 리트리버</tspan></text>
+  <circle cx="816" cy="407" r="3" fill="#44587e"/>
+  <text x="830" y="413" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Recall 48.0% → 54.1%</tspan></text>
+  <circle cx="816" cy="439" r="3" fill="#44587e"/>
+  <text x="830" y="445" font-weight="400" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">인용 </tspan><tspan font-family="IBM Plex Mono">30% </tspan><tspan font-family="IBM Plex Sans KR">이상 증가</tspan></text>
+</svg>
