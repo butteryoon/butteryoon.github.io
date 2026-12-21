@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">DEEPMIND · VOICE AGENT</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">deepmind.google · 2026-12-16</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Gemini Live 1</tspan><tspan font-family="IBM Plex Sans KR">과 </tspan><tspan font-family="IBM Plex Mono">Live Duplex 1</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">음성 에이전트 운영자가 볼 모델 </tspan><tspan font-family="IBM Plex Mono">ID·</tspan><tspan font-family="IBM Plex Sans KR">접근 경로·캐시 할인</tspan></text>
+  <rect x="88" y="223" width="1032" height="68" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="110" y="266" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Gemini Live </tspan><tspan font-family="IBM Plex Sans KR">공통 기반</tspan></text>
+  <text x="1098" y="266" font-weight="400" font-size="18" fill="#8ea4c6" text-anchor="end"><tspan font-family="IBM Plex Sans KR">저지연 음성·영상 대화</tspan></text>
+  <path d="M340 297 L340 302" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M340 311 l-5.5 -9 l11 0 z" fill="#4d6490"/>
+  <rect x="88" y="317" width="504" height="136" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="353" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">gemini-live-1</tspan></text>
+  <text x="108" y="379" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">프로덕션 음성 에이전트</tspan></text>
+  <text x="108" y="414" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">70+ </tspan><tspan font-family="IBM Plex Sans KR">언어</tspan></text>
+  <path d="M868 297 L868 302" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M868 311 l-5.5 -9 l11 0 z" fill="#4d6490"/>
+  <rect x="616" y="317" width="504" height="136" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="636" y="353" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">gemini-live-duplex-1</tspan></text>
+  <text x="636" y="379" font-weight="600" font-size="23" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">보고 듣고 말하기 동시에</tspan></text>
+  <text x="636" y="414" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">영어 중심</tspan></text>
+  <rect x="88" y="498" width="506" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">캐시 입력 할인</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">95%</tspan></text>
+  <rect x="614" y="498" width="506" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="632" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Tau-Bench 3.0 Voice</tspan></text>
+  <text x="632" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">88.0%</tspan></text>
+  <text x="1102" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">이전 </tspan><tspan font-family="IBM Plex Mono">79.2%</tspan></text>
+</svg>
