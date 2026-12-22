@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">NVIDIA · NEURIPS</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">blogs.nvidia.co.kr · 2026-12-21</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">NVIDIA </tspan><tspan font-family="IBM Plex Sans KR">오픈 모델 셋</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">에이전트 개발에 쓸 것만 골라 </tspan><tspan font-family="IBM Plex Mono">1</tspan><tspan font-family="IBM Plex Sans KR">차 자료와 대조</tspan></text>
+  <rect x="88" y="206" width="1032" height="78" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <rect x="102" y="220" width="4" height="50" rx="2" fill="#5ad1b4"/>
+  <text x="122" y="252" font-weight="600" font-size="19" fill="#5ad1b4"><tspan font-family="IBM Plex Sans KR">학습</tspan></text>
+  <text x="196" y="253" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Nemotron-Cascade</tspan></text>
+  <text x="1100" y="253" font-weight="400" font-size="18" fill="#8ea4c6" text-anchor="end"><tspan font-family="IBM Plex Sans KR">도메인 순차 </tspan><tspan font-family="IBM Plex Mono">RL</tspan></text>
+  <rect x="88" y="298" width="1032" height="78" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <rect x="102" y="312" width="4" height="50" rx="2" fill="#3b4d72"/>
+  <text x="122" y="344" font-weight="600" font-size="19" fill="#6c7f9e"><tspan font-family="IBM Plex Sans KR">추론</tspan></text>
+  <text x="196" y="345" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Sigma</tspan></text>
+  <text x="1100" y="345" font-weight="400" font-size="18" fill="#8ea4c6" text-anchor="end"><tspan font-family="IBM Plex Sans KR">블록 단위 확산 </tspan><tspan font-family="IBM Plex Mono">LM</tspan></text>
+  <rect x="88" y="390" width="1032" height="78" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <rect x="102" y="404" width="4" height="50" rx="2" fill="#3b4d72"/>
+  <text x="122" y="436" font-weight="600" font-size="19" fill="#6c7f9e"><tspan font-family="IBM Plex Sans KR">시험</tspan></text>
+  <text x="196" y="437" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">NeMo User Sim</tspan></text>
+  <text x="1100" y="437" font-weight="400" font-size="18" fill="#8ea4c6" text-anchor="end"><tspan font-family="IBM Plex Sans KR">시뮬 사용자로 테스트</tspan></text>
+  <rect x="88" y="498" width="1032" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">Sigma </tspan><tspan font-family="IBM Plex Sans KR">원문 수치</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">16+</tspan></text>
+  <text x="1102" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">카드와 불일치</tspan></text>
+</svg>
