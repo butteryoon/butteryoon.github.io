@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="55%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#241a38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ad1b4"/>
+      <stop offset="100%" stop-color="#7aa8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <rect x="88" y="50" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="92" font-family="IBM Plex Mono" font-weight="500" font-size="22" letter-spacing="3" fill="#5ad1b4">DAANGN · SPARK OPS</text>
+  <text x="1112" y="90" font-weight="400" font-size="21" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">medium.com/daangn · 2026-12-24</tspan></text>
+  <text x="88" y="140" font-weight="700" font-size="40" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">Spark </tspan><tspan font-family="IBM Plex Sans KR">코어 시간 모니터링</tspan></text>
+  <text x="88" y="178" font-weight="400" font-size="23" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">성공한 실행 뒤에 남는 유휴 코어를 찾는다</tspan></text>
+  <rect x="88" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="108" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">COLLECT</tspan></text>
+  <text x="108" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Sans KR">이벤트 로그</tspan></text>
+  <text x="108" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">S3 → BigQuery</tspan></text>
+  <rect x="446" y="267" width="314" height="141" rx="12" fill="#17304a" stroke="#5ad1b4" stroke-width="1.5"/>
+  <text x="466" y="303" font-weight="500" font-size="17" fill="#5ad1b4"><tspan font-family="IBM Plex Mono">FLAG</tspan></text>
+  <text x="466" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">idle </tspan><tspan font-family="IBM Plex Sans KR">판정</tspan></text>
+  <text x="466" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">&lt;30% · </tspan><tspan font-family="IBM Plex Sans KR">≥</tspan><tspan font-family="IBM Plex Mono">3 core-h</tspan></text>
+  <path d="M409 337 L430 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M439 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="804" y="267" width="314" height="141" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="824" y="303" font-weight="500" font-size="17" fill="#6c7f9e"><tspan font-family="IBM Plex Mono">TUNE</tspan></text>
+  <text x="824" y="333" font-weight="600" font-size="22" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">executor </tspan><tspan font-family="IBM Plex Sans KR">조정</tspan></text>
+  <text x="824" y="369" font-weight="400" font-size="17" fill="#8ea4c6"><tspan font-family="IBM Plex Mono">task</tspan><tspan font-family="IBM Plex Sans KR">를 여러 라운드로</tspan></text>
+  <path d="M767 337 L788 337" stroke="#4d6490" stroke-width="1.6" fill="none"/>
+  <path d="M797 337 l-9 -5.5 l0 11 z" fill="#4d6490"/>
+  <rect x="88" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="106" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">비용 절감</tspan></text>
+  <text x="106" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">17%</tspan></text>
+  <text x="400" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">33</tspan><tspan font-family="IBM Plex Sans KR">개 파이프라인</tspan></text>
+  <rect x="438" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="456" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">절감분 중</tspan></text>
+  <text x="456" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">70%</tspan></text>
+  <text x="750" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Mono">executor </tspan><tspan font-family="IBM Plex Sans KR">수</tspan></text>
+  <rect x="788" y="498" width="330" height="88" rx="12" fill="#16223a" stroke="#2a3a5c" stroke-width="1.5"/>
+  <text x="806" y="530" font-weight="500" font-size="18" fill="#8ea4c6"><tspan font-family="IBM Plex Sans KR">절감분 중</tspan></text>
+  <text x="806" y="568" font-weight="700" font-size="29" fill="#f2f5fb"><tspan font-family="IBM Plex Mono">5%</tspan></text>
+  <text x="1100" y="568" font-weight="400" font-size="17" fill="#6c7f9e" text-anchor="end"><tspan font-family="IBM Plex Sans KR">스큐 해소</tspan></text>
+</svg>
